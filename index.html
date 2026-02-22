@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Control 2026 - Arthur Reis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<div class="app">
+
+<header>
+<h1>STUDY CONTROL 2026</h1>
+<p>Sistema de Alta Performance</p>
+</header>
+
+<section class="panel">
+<h2>Progresso Mensal</h2>
+<div class="progress-container">
+<div id="monthlyProgress"></div>
+</div>
+<p id="monthlyText"></p>
+</section>
+
+<section class="month-nav panel">
+<button onclick="changeMonth(-1)">◀</button>
+<h2 id="monthTitle"></h2>
+<button onclick="changeMonth(1)">▶</button>
+</section>
+
+<section id="calendar" class="calendar panel"></section>
+
+<section id="dayDetails" class="panel hidden">
+<h2 id="selectedDate"></h2>
+<p><strong>Carga Horária:</strong> <span id="totalStudy"></span></p>
+
+<div id="studyChecklist"></div>
+
+<div class="timer-box">
+<h3>Cronômetro Neural</h3>
+<div id="timeDisplay">00:00:00</div>
+<div class="timer-controls">
+<button onclick="startTimer()">▶</button>
+<button onclick="pauseTimer()">⏸</button>
+<button onclick="resetTimer()">⟳</button>
+</div>
+</div>
+
+<div class="actions">
+<button class="complete" onclick="markDayDone()">Concluir Dia</button>
+<button class="danger" onclick="unmarkDayDone()">Desfazer</button>
+<button class="close" onclick="closeDay()">Fechar</button>
+</div>
+
+</section>
+
+<div id="notification" class="notification hidden"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
